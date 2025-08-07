@@ -1,0 +1,165 @@
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #000000;
+      --box-color: #ffffff;
+      --task-color: #f9f9f9;
+    }
+
+    body.dark {
+      --bg-color: #1a1a2e;
+      --text-color: #f1f1f1;
+      --box-color: #292b3a;
+      --task-color: #3b3e54;
+    }
+
+    * {
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(-45deg, #e1bee7, #f8bbd0, #c5cae9, #b2ebf2);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+      color: var(--text-color);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .wrapper {
+      margin-top: 40px;
+      background: var(--box-color);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+      width: 90%;
+      max-width: 550px;
+    }
+
+    h1 {
+      text-align: center;
+      color: orchid;
+      margin-bottom: 20px;
+    }
+
+    .mode-toggle {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .mode-toggle button {
+      padding: 8px 14px;
+      border-radius: 20px;
+      border: none;
+      background-color: orchid;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .task-input {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    #taskInput {
+      padding: 10px;
+      border: 2px solid orchid;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .options {
+      display: flex;
+      gap: 10px;
+      font-size: 14px;
+      align-items: center;
+    }
+
+    .datetime-inputs {
+      display: none;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    #dateInput,
+    #timeInput {
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    #addTaskBtn {
+      background-color: orchid;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+      color: black;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    #addTaskBtn:hover {
+      background-color: purple;
+      color: white;
+    }
+
+    #taskCounter {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    #taskList {
+      list-style: none;
+      padding: 0;
+    }
+
+    .task {
+      background-color: var(--task-color);
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .task.completed span {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    .task span {
+      font-size: 16px;
+    }
+
+    .task .time {
+      font-size: 13px;
+      color: black;
+      margin-top: 5px;
+    }
+
+    .task button {
+      background: none;
+      border: none;
+      color: red;
+      font-size: 16px;
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      cursor: pointer;
+    }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Day Planner with Dark Mode</title>
+  <link href="https://fonts.googleapis.com/css?family=Questrial&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Day Planner</h1>
+
+    <div class="mode-toggle">
+      <button id="modeToggle">Dark/Light</button>
+    </div>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter your task" />
+
+      <div class="options">
+        <label for="today">
+          <input type="radio" id="today" name="taskType" value="today" checked />
+          Today
+        </label>
+        <label for="future">
+          <input type="radio" id="future" name="taskType" value="future" />
+          Future
+        </label>
+      </div>
+
+      <div class="datetime-inputs" id="futureInputs">
+        <input type="date" id="dateInput" />
+        <input type="time" id="timeInput" />
+      </div>
+
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <p id="taskCounter">You have 0 tasks</p>
+    <ul id="taskList"></ul>
+  </div>
+<script src="script.js" type="text/javascript"></script>
+</body>
+</html>
